@@ -1,0 +1,39 @@
+body{
+    background: linear-gradient(to bottom right,lightgreen,lightblue);
+    height: 100vh;
+}
+
+#wrapper{
+    border-radius: 5px;
+    height: 500px;
+    width: 400px;
+    background: linear-gradient(to bottom right, lavender,lightblue);
+    text-align: center;
+    align-items: center;
+    margin-left: 40%;
+}
+
+#wrapper h2{
+    color: #000080;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 30px;
+}
+#wrapper input[type="text"]{
+    width: 80%;
+    height: 30px;
+    border-radius: 5px;
+    border: 1px solid skyblue;
+    margin-top: 10px;
+}
+
+#wrapper #add{
+    background: linear-gradient(to bottom right,pink,tomato);
+    border-radius: 5px;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 20px;
+    padding: 10px 20px;
+    margin-top: 10px;
+    border: none;
+    cursor: pointer;
+}
